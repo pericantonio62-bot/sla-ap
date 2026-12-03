@@ -1,0 +1,95 @@
+.gallery {
+  &-intro {
+    color: #e21d28;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    margin-top: 6rem;
+  }
+
+  &-heading {
+    color: #111;
+    font-size: 4rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+  }
+
+  &-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-bottom: 5rem;
+    position: relative;
+    transition: all 0.3s;
+
+    &-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-size: cover;
+      object-fit: cover;
+      border-radius: 11px;
+      will-change: transform;
+      transform: scale3d(1, 1, 1);
+      transition: all 0.3s;
+
+      &-decor {
+        &:hover {
+          transform: scale3d(1.04, 1.04, 1);
+        }
+      }
+
+      &-before {
+        position: relative;
+        transition: all 0.3s;
+        will-change: transform;
+
+        &:hover {
+          transform: scale3d(1.04, 1.04, 1);
+        }
+
+        &::before {
+          content: "Prije";
+          display: block;
+          position: absolute;
+          top: 1rem;
+          left: 1rem;
+          z-index: 100;
+          padding: 0.8rem;
+          background-color: #111;
+          color: #fff;
+          font-size: 1.6rem;
+          text-transform: uppercase;
+          letter-spacing: 0.6px;
+          border-radius: 11px;
+        }
+      }
+
+      &-after {
+        position: relative;
+        transition: all 0.3s;
+        will-change: transform;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+
+        &::before {
+          content: "Poslije";
+          display: block;
+          position: absolute;
+          top: 1rem;
+          left: 1rem;
+          z-index: 100;
+          padding: 0.8rem;
+          background-color: #e21d28;
+          color: #fff;
+          font-size: 1.6rem;
+          text-transform: uppercase;
+          letter-spacing: 0.6px;
+          border-radius: 11px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+.ourwork__cars {
+  &-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 150rem;
+    margin: 0 auto;
+    padding: 4rem 0rem 5rem 0rem;
+
+    &-card-before {
+      position: relative;
+      will-change: transform;
+      transform: scale3d(1, 1, 1);
+      transition: all 0.3s;
+
+      &:hover {
+        transform: scale3D(1.04, 1.04, 1);
+      }
+
+      &::before {
+        content: "Prije";
+        display: block;
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        z-index: 100;
+        padding: 0.8rem;
+        background-color: #111;
+        color: #fff;
+        font-size: 1.6rem;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        border-radius: 11px;
+      }
+    }
+
+    &-card-after {
+      position: relative;
+      will-change: transform;
+      transition: all 0.3s;
+      transform: scale3d(1, 1, 1);
+
+      &:hover {
+        transform: scale3D(1.04, 1.04, 1);
+      }
+
+      &::after {
+        content: "Poslije";
+        display: block;
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        z-index: 100;
+        padding: 0.8rem;
+        background-color: #e21d28;
+        color: #fff;
+        font-size: 1.6rem;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        border-radius: 11px;
+      }
+    }
+  }
+
+  &-photo-before {
+    width: 100%;
+    height: 120%;
+    background-size: cover;
+    border-radius: 11px;
+    display: block;
+    object-fit: cover;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  &-photo-after {
+    width: 100%;
+    height: 120%;
+    background-size: cover;
+    border-radius: 11px;
+    display: block;
+    object-fit: cover;
+    transition: all 0.3s;
+    position: relative;
+  }
+}
+
+.ourwork__room {
+  display: grid;
+  grid-template: repeat(7, 5vw) / repeat(8, 1fr);
+  grid-gap: 1.5rem;
+  padding: 1.5rem;
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.3s;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  &__item {
+    &--1 {
+      grid-row: 1 / span 2;
+      grid-column: 1 / span 2;
+    }
+
+    &--2 {
+      grid-row: 1 / span 3;
+      grid-column: 3 / span 3;
+    }
+
+    &--3 {
+      grid-row: 1 / span 2;
+      grid-column: 6 / 7;
+    }
+
+    &--4 {
+      grid-row: 1 / span 2;
+      grid-column: 7 / -1;
+    }
+
+    &--5 {
+      grid-row: 3 / span 3;
+      grid-column: 1 / span 2;
+    }
+
+    &--6 {
+      grid-row: 4 / span 2;
+      grid-column: 3 / span 2;
+    }
+
+    &--7 {
+      grid-row: 4 / 5;
+      grid-column: 5 / 6;
+    }
+
+    &--8 {
+      grid-row: 3 / span 2;
+      grid-column: 6 / span 2;
+    }
+
+    &--9 {
+      grid-row: 3 / span 3;
+      grid-column: 8 / -1;
+    }
+
+    &--10 {
+      grid-row: 6 / span 2;
+      grid-column: 1 / 2;
+    }
+
+    &--11 {
+      grid-row: 6 / span 2;
+      grid-column: 2 / span 2;
+    }
+
+    &--12 {
+      grid-row: 6 / span 2;
+      grid-column: 4 / 5;
+    }
+
+    &--13 {
+      grid-row: 5 / span 3;
+      grid-column: 5 / span 3;
+    }
+
+    &--14 {
+      grid-row: 6 / span 2;
+      grid-column: 8 / -1;
+    }
+  }
+}

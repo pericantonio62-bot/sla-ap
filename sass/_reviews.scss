@@ -1,0 +1,196 @@
+.reviews {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  background-color: #fff;
+  padding: 2.4rem 2rem;
+  border-radius: 11px;
+  width: 100%;
+  max-width: 65rem;
+  box-shadow: 0 1.6rem 2rem rgba(0, 0, 0, 0.1);
+  margin: 0 auto 4.6rem auto;
+
+  &__rating {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+
+    &-first-section {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+
+      &-number-avg {
+        font-size: 4rem;
+        color: #222;
+        font-weight: 600;
+        margin-right: 0.8rem;
+      }
+
+      &-number {
+        color: #555;
+        font-size: 2.6rem;
+      }
+
+      &-stars {
+        display: flex;
+        margin-top: 0.4rem;
+      }
+
+      &-star {
+        height: 2.6rem;
+        width: 2.6rem;
+        color: yellow;
+        stroke: yellow;
+        margin-right: 0.2rem;
+        margin-bottom: 0.6rem;
+      }
+
+      &-all {
+        color: #555;
+        font-size: 1.5rem;
+        font-weight: 200;
+      }
+    }
+
+    &-second-section {
+      display: flex;
+      column-gap: 1.6rem;
+
+      &-icon {
+        height: 4rem;
+        width: 4rem;
+        color: #fff;
+        padding: 1.8rem;
+        background-color: #e21d28;
+        border-radius: 50%;
+      }
+
+      &-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      &-heading {
+        color: #222;
+        font-size: 2.6rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      &-subheading {
+        color: #444;
+        font-size: 2rem;
+        font-weight: 300;
+        margin-bottom: 1rem;
+      }
+
+      &-paragraph {
+        color: #555;
+        font-size: 1.8rem;
+        font-weight: 300;
+      }
+    }
+  }
+}
+
+.reviews-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 2rem;
+  row-gap: 9.6rem;
+
+  &-individual {
+    background-color: #fff;
+    padding: 2.6rem 0.8rem;
+    border-radius: 11px;
+    box-shadow: 0 1.6rem 2rem rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    transition: all 0.3s;
+    transform: scale3d(1, 1, 1);
+    will-change: transform;
+    overflow: hidden;
+
+    &:hover {
+      transform: scale3d(1.04, 1.04, 1);
+    }
+
+    &-person {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+
+      &-name {
+        color: #222;
+        font-size: 1.8rem;
+        font-weight: 600;
+        margin-bottom: 0.8rem;
+        margin-right: 1rem;
+      }
+
+      &-google {
+        color: #555;
+        font-size: 1rem;
+      }
+
+      &-logo-red {
+        font-size: 3rem;
+        color: #e21d28;
+        background-color: #ffc8cb;
+        border-radius: 50%;
+        padding: 0.6rem 2rem;
+      }
+
+      &-logo-blue {
+        font-size: 3rem;
+        color: #2f43ff;
+        background-color: #b3c8ff;
+        border-radius: 50%;
+        padding: 1rem 1.6rem;
+      }
+
+      &-logo-green {
+        font-size: 3rem;
+        color: #08e500;
+        background-color: #caffc4;
+        border-radius: 50%;
+        padding: 1rem 1.6rem;
+      }
+
+      &-stars {
+        display: flex;
+        margin-top: 0.4rem;
+      }
+
+      &-star {
+        height: 2.4rem;
+        width: 2.4rem;
+        color: yellow;
+        stroke: yellow;
+        margin-right: 0.2rem;
+        margin-bottom: 0.6rem;
+      }
+
+      &-paragraph {
+        padding: 0 5rem 0 2.4rem;
+        margin-top: 2rem;
+        color: #444;
+        font-weight: 400;
+        font-size: 1.4rem;
+        line-height: 1.6;
+      }
+    }
+
+    &-flex-margin {
+      margin-top: -0.75rem;
+    }
+  }
+}

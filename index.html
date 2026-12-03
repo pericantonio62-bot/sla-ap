@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Antonio Perić" />
+    <meta
+      name="keywords"
+      content="Automehaničar, Soboslikar, Ličilac, Automobili, Popravak Automobila, Lakiranje Automobila, SLA Ante Perić, Đakovo"
+    />
+    <meta
+      name="description"
+      content="SLA Ante Perić iz Đakova pruža profesionalne soboslikarske radove, ličenje, autolimariju i autolakiranje uz kvalitetu, iskustvo i pouzdanu uslugu."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <title>SLA AP</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html"
+          ><img src="img/logo.png" alt="Logo photo" class="navbar__img"
+        /></a>
+        <ul class="navbar__list">
+          <li><a href="index.html" class="navbar__list-item">Početna</a></li>
+          <li><a href="about-us.html" class="navbar__list-item">O nama</a></li>
+          <li class="navbar__list-dropdown">
+            <a href="#" class="navbar__list-item">Galerija</a>
+            <ul class="navbar__list-dropdown-list">
+              <li>
+                <a href="cars.html" class="navbar__list-dropdown-list-item"
+                  >Autolimarija i autolakirnica
+                </a>
+              </li>
+              <li>
+                <a href="decor.html" class="navbar__list-dropdown-list-item"
+                  >Soboslikarsko-ličilački radovi
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <a href="contact.html" class="navbar__list-item-last btn"
+              ><ion-icon name="call-outline" class="hero-icon"></ion-icon
+              >Kontakt</a
+            >
+          </li>
+        </ul>
+
+        <button class="btn-mobile-nav">
+          <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+
+          <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+        </button>
+      </nav>
+
+      <div class="header__section">
+        <div class="fade-in">
+          <h1 class="header__heading">
+            Više od 50 godina brinemo o <span>vašem vozilu</span>
+          </h1>
+          <p class="header__text">
+            Profesionalna autolimarija, autolakiranje i soboslikarski radovi u
+            Đakovu, uz iskustvo i kvalitetu kojoj vjeruju generacije klijenata.
+          </p>
+          <a href="contact.html" class="btn btn-hover">
+            <ion-icon name="calendar-outline" class="hero-icon"></ion-icon>
+            Zatražite ponudu &rarr;
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="grey-background">
+        <section class="container">
+          <h2 class="heading-secondary fade-in">Naše usluge</h2>
+          <p class="heading-secondary-paragraph fade-in">
+            Pružamo kompletnu uslugu za vaš automobil i prostor, uz vrhunsku
+            kvalitetu materijala, preciznu izvedbu i dugogodišnje iskustvo.
+          </p>
+
+          <div class="services fade-in">
+            <div class="services-item">
+              <ion-icon name="hammer-outline" class="services-icon"></ion-icon>
+              <p class="services-heading">Autolimarija</p>
+              <p class="services-text">
+                Popravak oštećenja karoserije, ravnanje i priprema vozila nakon
+                prometnih nezgoda ili drugih oštećenja
+              </p>
+            </div>
+            <div class="services-item">
+              <ion-icon name="car-outline" class="services-icon"></ion-icon>
+              <p class="services-heading">Autolakiranje</p>
+              <p class="services-text">
+                Profesionalno lakiranje vozila uz kvalitetne materijale,
+                precizno nijansiranje boje i vrhunsku završnu obradu
+              </p>
+            </div>
+            <div class="services-item">
+              <ion-icon
+                name="color-palette-outline"
+                class="services-icon"
+              ></ion-icon>
+              <p class="services-heading">Soboslikarski radovi</p>
+              <p class="services-text">
+                Profesionalno bojanje interijera, poslovnih prostora i fasada uz
+                kvalitetne materijale i pažljivu izvedbu
+              </p>
+            </div>
+            <div class="services-item">
+              <ion-icon name="brush-outline" class="services-icon"></ion-icon>
+              <p class="services-heading">Dekorativne tehnike</p>
+              <p class="services-text">
+                Dekorativne obrade zidova, posebni efekti i moderne tehnike koje
+                svakom prostoru daju jedinstven i elegantan izgled
+              </p>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-center fade-in">
+            Kontaktirajte nas &rarr;
+          </a>
+        </section>
+      </div>
+
+      <section class="container white-background">
+        <div class="introduction">
+          <div class="introduction-photo fade-in">
+            <img src="img/obitelj.avif" alt="Family photo" />
+          </div>
+          <div class="introduction-textbox fade-in">
+            <p class="introduction-textbox-intro">OD 1969.</p>
+            <h3 class="introduction-textbox-heading">
+              Obiteljska tradicija koja traje <span>generacijama</span>
+            </h3>
+            <p class="introduction-textbox-paragraph">
+              SLA Ante Perić djeluje u Đakovu od 1969. godine. Više od pet
+              desetljeća gradimo iskustvo u autolimariji, autolakiranju i
+              soboslikarskim radovima.
+            </p>
+
+            <div class="introduction-textbox-boxes">
+              <div class="introduction-textbox-box">
+                <p class="introduction-textbox-box-number">57+</p>
+                <p class="introduction-textbox-box-text">godina iskustva</p>
+              </div>
+              <div class="introduction-textbox-box">
+                <p class="introduction-textbox-box-number">1000+</p>
+                <p class="introduction-textbox-box-text">
+                  zadovoljnih klijenata
+                </p>
+              </div>
+              <div class="introduction-textbox-box">
+                <p class="introduction-textbox-box-number">3000+</p>
+                <p class="introduction-textbox-box-text">završenih projekata</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="grey-background">
+        <div class="container-small">
+          <h2 class="heading-secondary fade-in">Naši autolakirerski radovi</h2>
+          <p class="heading-secondary-paragraph fade-in">
+            Pogledajte primjere prije i poslije naših autolimarskih i
+            lakirerskih zahvata.
+          </p>
+
+          <section class="ourwork__cars">
+            <div class="ourwork__cars-section fade-in">
+              <div class="ourwork__cars-section-card-before">
+                <img
+                  src="img/OurWork Cars/mercedes-plavi-1.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-before"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-before">
+                <img
+                  src="img/OurWork Cars/mercedes-plavi-2.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-before"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-after">
+                <img
+                  src="img/OurWork Cars/mercedes-plavi-3.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-after"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-after">
+                <img
+                  src="img/OurWork Cars/mercedes-plavi-4.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-after"
+                />
+              </div>
+            </div>
+            <div class="ourwork__cars-section fade-in">
+              <div class="ourwork__cars-section-card-before">
+                <img
+                  src="img/OurWork Cars/mercedes-sivi-1.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-before"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-before">
+                <img
+                  src="img/OurWork Cars/mercedes-sivi-2.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-before"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-after">
+                <img
+                  src="img/OurWork Cars/mercedes-sivi-3.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-after"
+                />
+              </div>
+              <div class="ourwork__cars-section-card-after">
+                <img
+                  src="img/OurWork Cars/mercedes-sivi-4.webp"
+                  alt="Photo of mercedes"
+                  class="ourwork__cars-photo-after"
+                />
+              </div>
+            </div>
+            <a href="cars.html" class="btn btn-center fade-in">
+              Pogledajte cijelu galeriju <span>&rarr;</span>
+            </a>
+          </section>
+        </div>
+      </div>
+
+      <div class="white-background container">
+        <section class="equipment">
+          <div class="equipment__box">
+            <div class="equipment__textbox fade-in">
+              <p class="equipment__textbox-intro">Profesionalna oprema</p>
+              <p class="equipment__textbox-heading">
+                Profesionalni uvjeti za <span>vrhunsku</span> završnu obradu
+              </p>
+              <p class="equipment__textbox-paragraph">
+                Moderna lakirna komora omogućuje kvalitetno i precizno lakiranje
+                vozila u kontroliranim uvjetima. Profesionalna oprema i pažljivo
+                pripremljen proces osiguravaju ujednačenu boju i kvalitetnu
+                završnu obradu.
+              </p>
+              <div class="equipment__textbox__sections">
+                <div class="equipment__textbox__sections-individual">
+                  <ion-icon
+                    class="equipment__textbox__sections-icon"
+                    name="thermometer-outline"
+                  ></ion-icon>
+                  <p class="equipment__textbox__sections-text">
+                    Kontrolirani uvjeti
+                  </p>
+                </div>
+                <div class="equipment__textbox__sections-individual">
+                  <ion-icon
+                    class="equipment__textbox__sections-icon"
+                    name="color-fill-outline"
+                  ></ion-icon>
+                  <p class="equipment__textbox__sections-text">
+                    Precizno lakiranje
+                  </p>
+                </div>
+                <div class="equipment__textbox-sections-individual">
+                  <ion-icon
+                    class="equipment__textbox__sections-icon"
+                    name="checkmark-circle-outline"
+                  ></ion-icon>
+                  <p class="equipment__textbox__sections-text">
+                    Vrhunska obrada
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="equipment__photobox fade-in">
+              <img
+                src="img/komora.webp"
+                alt="Photo of our equipment"
+                class="equipment__photobox-photo"
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="grey-background">
+        <section class="container">
+          <h2 class="heading-secondary fade-in">
+            Naši soboslikarsko-ličilački radovi
+          </h2>
+          <p class="heading-secondary-paragraph fade-in">
+            Pogledajte primjere prije i poslije naših soboslikarskih i
+            ličilačkih zahvata.
+          </p>
+
+          <div class="ourwork__room fade-in">
+            <figure class="ourwork__item ourwork__room__item--1">
+              <img
+                src="img/OurWork Room/slika1.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--2">
+              <img
+                src="img/OurWork Room/slika2.webp"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--3">
+              <img
+                src="img/OurWork Room/slika3.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--4">
+              <img
+                src="img/OurWork Room/slika4.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--5">
+              <img
+                src="img/OurWork Room/slika5.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--6">
+              <img
+                src="img/OurWork Room/slika6.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--7">
+              <img
+                src="img/OurWork Room/slika7.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--8">
+              <img
+                src="img/OurWork Room/slika8.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--9">
+              <img
+                src="img/OurWork Room/slika9.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--10">
+              <img
+                src="img/OurWork Room/slika10.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--11">
+              <img
+                src="img/OurWork Room/slika11.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--12">
+              <img
+                src="img/OurWork Room/slika12.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--13">
+              <img
+                src="img/OurWork Room/slika13.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+            <figure class="ourwork__item ourwork__room__item--14">
+              <img
+                src="img/OurWork Room/slika14.avif"
+                alt="Photo of our work"
+                class="ourwork__room__img"
+              />
+            </figure>
+          </div>
+          <a href="decor.html" class="btn btn-center fade-in">
+            Pogledajte cijelu galeriju <span>&rarr;</span>
+          </a>
+        </section>
+      </div>
+
+      <div class="white-background">
+        <section class="container">
+          <h2 class="heading-secondary fade-in">
+            Što kažu naši <span>klijenti</span>
+          </h2>
+          <p class="heading-secondary-paragraph fade-in">
+            Povjerenje naših klijenata najbolja je potvrda kvalitete našeg rada.
+          </p>
+
+          <div class="reviews fade-in">
+            <div class="reviews__rating">
+              <div class="reviews__rating-first-section">
+                <p class="reviews__rating-first-section-number-avg">4,8</p>
+                <p class="reviews__rating-first-section-number">/ 5</p>
+              </div>
+              <div class="reviews__rating-first-section-stars">
+                <ion-icon
+                  class="reviews__rating-first-section-star"
+                  name="star"
+                ></ion-icon>
+                <ion-icon
+                  class="reviews__rating-first-section-star"
+                  name="star"
+                ></ion-icon>
+                <ion-icon
+                  class="reviews__rating-first-section-star"
+                  name="star"
+                ></ion-icon>
+                <ion-icon
+                  class="reviews__rating-first-section-star"
+                  name="star"
+                ></ion-icon>
+                <ion-icon
+                  class="reviews__rating-first-section-star"
+                  name="star"
+                ></ion-icon>
+              </div>
+              <p class="reviews__rating-first-section-all">26 recenzija</p>
+            </div>
+
+            <div class="reviews__rating-second-section">
+              <div>
+                <ion-icon
+                  class="reviews__rating-second-section-icon"
+                  name="people-outline"
+                ></ion-icon>
+              </div>
+              <div class="reviews__rating-second-section-text">
+                <p class="reviews__rating-second-section-heading">
+                  SLA Ante Perić
+                </p>
+                <p class="reviews__rating-second-section-subheading">
+                  Frankopanska 11, Đakovo
+                </p>
+                <p class="reviews__rating-second-section-paragraph">
+                  Na temelju 26 Google recenzija
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-boxes fade-in">
+            <div class="reviews-boxes-individual">
+              <div class="reviews-boxes-individual-person">
+                <p class="reviews-boxes-individual-person-logo-red">I</p>
+                <div class="reviews-flex-row">
+                  <p class="reviews-boxes-individual-person-name">Ivan K.</p>
+                  <p class="reviews-boxes-individual-person-google">
+                    Google recenzija
+                  </p>
+                </div>
+                <div class="reviews-boxes-individual-flex-margin">
+                  <div class="reviews-boxes-individual-person-stars">
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                  </div>
+                  <p class="reviews-boxes-individual-person-google">
+                    prije 3 mjeseca
+                  </p>
+                </div>
+              </div>
+              <div>
+                <p class="reviews-boxes-individual-person-paragraph">
+                  "Čista petica i što se tiče kvalitete, posla, cijene,
+                  profesionalnosti i odnosa prema klijentu."
+                </p>
+              </div>
+            </div>
+            <div class="reviews-boxes-individual">
+              <div class="reviews-boxes-individual-person">
+                <p class="reviews-boxes-individual-person-logo-blue">F</p>
+                <div class="reviews-boxes-individual-flex">
+                  <p class="reviews-boxes-individual-person-name">Fran J.</p>
+                  <p class="reviews-boxes-individual-person-google">
+                    Google recenzija
+                  </p>
+                </div>
+                <div class="reviews-boxes-individual-flex-margin">
+                  <div class="reviews-boxes-individual-person-stars">
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                  </div>
+                  <p class="reviews-boxes-individual-person-google">
+                    prije 6 mjeseci
+                  </p>
+                </div>
+              </div>
+              <div>
+                <p class="reviews-boxes-individual-person-paragraph">
+                  "Ugodan i uređen servis za lakiranje automobila, profesionalna
+                  usluga po pristupačnoj cijeni."
+                </p>
+              </div>
+            </div>
+            <div class="reviews-boxes-individual">
+              <div class="reviews-boxes-individual-person">
+                <p class="reviews-boxes-individual-person-logo-green">L</p>
+                <div class="reviews-boxes-individual-flex">
+                  <p class="reviews-boxes-individual-person-name">Luka N.</p>
+                  <p class="reviews-boxes-individual-person-google">
+                    Google recenzija
+                  </p>
+                </div>
+                <div class="reviews-boxes-individual-flex-margin">
+                  <div class="reviews-boxes-individual-person-stars">
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                    <ion-icon
+                      class="reviews-boxes-individual-person-star"
+                      name="star"
+                    ></ion-icon>
+                  </div>
+                  <p class="reviews-boxes-individual-person-google">
+                    prije 8 mjeseci
+                  </p>
+                </div>
+              </div>
+              <div>
+                <p class="reviews-boxes-individual-person-paragraph">
+                  "Prezadovoljan, za sve se može dogovoriti. Dugi niz konkretnog
+                  i profesionalnog poslovanja, odlično."
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="grey-background">
+        <section class="container">
+          <div class="cta cta__grid">
+            <div class="cta__textbox fade-in">
+              <p class="cta__textbox-intro">Spremni za dogovor?</p>
+              <p class="cta__textbox-heading">
+                Trebate popravak, lakiranje ili <span>procjenu štete?</span>
+              </p>
+              <p class="cta__textbox-paragraph">
+                Javite nam se i dogovorite termin ili zatražite ponudu za svoje
+                vozilo. Brzo ćemo Vam odgovoriti i predložiti najbolje rješenje.
+              </p>
+              <a href="contact.html" class="btn btn-margin"
+                >Zatražite ponudu &rarr;</a
+              >
+            </div>
+            <div class="cta__photobox">
+              <img
+                src="img/lakiranje.webp"
+                alt="Photo of varnisher"
+                class="cta__photobox-photo"
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__first-section fade-in">
+            <div class="footer__first-section-photo">
+              <img src="img/logo.png" alt="Logo photo" />
+              <p class="footer__first-section-paragraph">
+                Više od 50 godina iskustva u soboslikarskim radovima,
+                autolimariji i autolakiranju. Kvaliteta, preciznost i
+                zadovoljstvo klijenata na prvom su mjestu.
+              </p>
+            </div>
+          </div>
+
+          <div class="footer__second-section fade-in">
+            <p class="footer__second-section-heading">Kontakt</p>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="location"
+              ></ion-icon>
+              <p class="footer__second-section-individual-text">
+                Frankopanska 11, Đakovo
+              </p>
+            </div>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="call"
+              ></ion-icon>
+              <p class="footer__second-section-individual-text">
+                +385 98 854 855
+              </p>
+            </div>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="mail"
+              ></ion-icon>
+              <p class="footer__second-section-individual-text">
+                info@sla-ante-peric.hr
+              </p>
+            </div>
+          </div>
+
+          <div class="footer__second-section fade-in">
+            <p class="footer__second-section-heading">Radno vrijeme</p>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="time"
+              ></ion-icon>
+              <div class="footer__second-section-individual-helper">
+                <p class="footer__second-section-individual-text no-mb">
+                  Ponedjeljak - Petak
+                </p>
+                <p class="footer__second-section-individual-text">
+                  08:00 - 16:00
+                </p>
+              </div>
+            </div>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="time"
+              ></ion-icon>
+              <p class="footer__second-section-individual-text">
+                Subota, po dogovoru
+              </p>
+            </div>
+            <div class="footer__second-section-individual">
+              <ion-icon
+                class="footer__second-section-individual-icon"
+                name="time"
+              ></ion-icon>
+              <p class="footer__second-section-individual-text">
+                Nedjelja, ne radimo
+              </p>
+            </div>
+          </div>
+
+          <div class="footer__third-section fade-in">
+            <p class="footer__third-section-heading">Pratite nas</p>
+            <div class="footer__third-section-individual">
+              <a
+                href="https://www.facebook.com/sla.ap.dj"
+                class="footer__third-section-individual-link footer__third-section-individual-link-facebook"
+              >
+                <ion-icon
+                  class="footer__third-section-individual-icon"
+                  name="logo-facebook"
+                ></ion-icon>
+              </a>
+              <p class="footer__third-section-individual-text">Facebook</p>
+            </div>
+            <div class="footer__third-section-individual">
+              <a
+                href="https://www.instagram.com/sla_ap_auto/"
+                class="footer__third-section-individual-link footer__third-section-individual-link-instagram"
+              >
+                <ion-icon
+                  class="footer__third-section-individual-icon"
+                  name="logo-instagram"
+                ></ion-icon>
+              </a>
+              <p class="footer__third-section-individual-text">Instagram</p>
+            </div>
+            <div class="footer__third-section-individual-address">
+              <a
+                href="https://www.google.com/maps/place/PERI%C4%86+ANTE/@45.3133726,18.4125424,17z/data=!3m1!4b1!4m6!3m5!1s0x475c559a0ed9667f:0xdecb02ceeee10ed9!8m2!3d45.3133726!4d18.4151173!16s%2Fg%2F1tnqfsf6?entry=ttu&g_ep=EgoyMDI2MDkyMy4wIKXMDSoASAFQAw%3D%3D"
+                class="footer__third-section-individual-address-btn"
+                ><ion-icon
+                  class="footer__third-section-individual-address-logo"
+                  name="location"
+                ></ion-icon>
+                Prikažite na karti&nbsp; &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copyright fade-in">
+        <p class="footer-copyright-text">
+          © 2026 SLA Ante Perić. Sva prava pridržana.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

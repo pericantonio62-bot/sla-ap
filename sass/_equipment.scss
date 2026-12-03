@@ -1,0 +1,78 @@
+.equipment {
+  &__box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    padding: 2rem;
+    background-color: #222;
+    border-radius: 11px;
+  }
+
+  &__textbox {
+    &-intro {
+      color: #e21d28;
+      font-size: 1.4rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 0.2rem;
+      margin-bottom: 3rem;
+      padding-top: 1rem;
+      display: inline-block;
+      position: relative;
+
+      &::after {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 3rem;
+        left: 0;
+        border-bottom: 4px solid #e21d28;
+        width: 30%;
+      }
+    }
+
+    &-heading {
+      color: #fff;
+      font-size: 3.2rem;
+      font-weight: 500;
+      line-height: 1.1;
+      margin-bottom: 1.6rem;
+    }
+
+    &-paragraph {
+      color: #e0e0e0;
+      font-size: 1.6rem;
+      font-weight: 300;
+      line-height: 1.8;
+      margin-bottom: 4rem;
+    }
+
+    &__sections {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+
+      &-icon {
+        height: 6rem;
+        width: 6rem;
+        color: #e9000c;
+        margin-bottom: 0.8rem;
+      }
+
+      &-text {
+        color: #e4e4e4;
+        font-size: 1.8rem;
+        line-height: 1.2;
+      }
+    }
+  }
+
+  &__photobox {
+    &-photo {
+      background-size: cover;
+      width: 100%;
+      height: 100%;
+      border-radius: 11px;
+    }
+  }
+}
