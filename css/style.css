@@ -1303,6 +1303,29 @@ span {
   letter-spacing: 0.6px;
   border-radius: 11px;
 }
+.gallery-section-photo-during {
+  position: relative;
+  transition: all 0.3s;
+  will-change: transform;
+}
+.gallery-section-photo-during:hover {
+  transform: scale(1.05);
+}
+.gallery-section-photo-during::before {
+  content: "Tijekom";
+  display: block;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.8rem;
+  background-color: #fff;
+  color: #000;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-radius: 11px;
+}
 
 .contact-us-intro {
   color: #e21d28;
@@ -1459,11 +1482,11 @@ span {
 }
 @media (max-width: 56.25em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-small.png);
+    background-image: url(../img/hero-small.png);
     background-position: top;
   }
   .navbar {
-    height: 11vh;
+    height: 9vh;
     padding: 0 4rem;
   }
   .header__section {

@@ -90,6 +90,32 @@
           border-radius: 11px;
         }
       }
+
+      &-during {
+        position: relative;
+        transition: all 0.3s;
+        will-change: transform;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+
+        &::before {
+          content: "Tijekom";
+          display: block;
+          position: absolute;
+          top: 1rem;
+          left: 1rem;
+          z-index: 100;
+          padding: 0.8rem;
+          background-color: #fff;
+          color: #000;
+          font-size: 1.6rem;
+          text-transform: uppercase;
+          letter-spacing: 0.6px;
+          border-radius: 11px;
+        }
+      }
     }
   }
 }

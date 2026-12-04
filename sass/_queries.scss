@@ -88,19 +88,12 @@
 
 @media (max-width: 56.25em) {
   .header {
-    background-image:
-      linear-gradient(
-        to right,
-        rgba(0, 0, 0, 0.6) 0%,
-        rgba(0, 0, 0, 0.4) 50%,
-        rgba(0, 0, 0, 0.1) 100%
-      ),
-      url(../img/hero-small.png);
+    background-image: url(../img/hero-small.png);
     background-position: top;
   }
 
   .navbar {
-    height: 11vh;
+    height: 9vh;
     padding: 0 4rem;
   }
 
