@@ -112,6 +112,12 @@
         align-items: center;
         justify-content: center;
         margin-bottom: 1.4rem;
+        text-decoration: none;
+        transition: all 0.3s;
+
+        &:hover {
+          color: #e21d28;
+        }
       }
 
       &-address {
