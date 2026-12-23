@@ -1071,7 +1071,7 @@ span {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.98) 20%, rgba(245, 245, 245, 0.84) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.jpg);
+  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.98) 20%, rgba(245, 245, 245, 0.84) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.webp);
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -1426,7 +1426,7 @@ span {
     height: 8rem;
   }
   .footer__first-section-photo .footer__first-section-paragraph {
-    max-width: 18rem;
+    max-width: 17rem;
   }
 }
 @media (max-width: 67em) {
@@ -1485,9 +1485,9 @@ span {
     margin-bottom: 1rem;
   }
 }
-@media (max-width: 56.25em) {
+@media (max-width: 56.35em) {
   .header {
-    background-image: url(../img/hero-small.png);
+    background-image: url(../img/hero-small.webp);
     background-position: top;
   }
   .navbar {
@@ -1564,6 +1564,9 @@ span {
   .about-us__header-grid {
     gap: 0rem;
   }
+  .about-us__header-textbox-section {
+    gap: 1rem;
+  }
   .about-us__header-textbox-section-individual {
     display: flex;
     flex-direction: column;
@@ -1588,6 +1591,7 @@ span {
   }
   .footer__grid {
     grid-template-columns: 1fr 1fr;
+    row-gap: 2rem;
   }
   .introduction {
     gap: 2rem;
@@ -1666,7 +1670,7 @@ span {
     display: none;
   }
 }
-@media (max-width: 46.875em) {
+@media (max-width: 48.1em) {
   .equipment__textbox__sections-text {
     font-size: 1.2rem;
   }
@@ -1678,10 +1682,11 @@ span {
     padding: 2rem 0;
   }
   .about-us__header-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
   .about-us__header-textbox {
-    padding-top: 8rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1697,11 +1702,12 @@ span {
   }
   .about-us__header-textbox-section {
     gap: 2rem;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
   }
   .about-us__header-textbox-section-individual-icon {
     margin: 0 auto;
+    font-size: 3rem;
   }
   .about-us__header-textbox-section-individual-textbox {
     text-align: center;
@@ -1712,17 +1718,24 @@ span {
   .about-us__header-textbox-section-individual-paragraph {
     color: #333;
     max-width: 13rem;
+    font-size: 1.6rem;
   }
   .about-us__header::before {
     background-position: top;
+    background-size: cover;
+    background-image: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.85) 20%, rgba(245, 245, 245, 0.7) 45%, rgba(245, 245, 245, 0.45) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.webp);
   }
   .about-us-main {
     gap: 1rem;
   }
+  .footer__first-section-photo img {
+    width: 14rem;
+    height: 8rem;
+  }
 }
 @media (max-width: 43.75em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-smallest.png);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-smallest.webp);
     background-position: top;
   }
   .header__section {
@@ -1796,7 +1809,7 @@ span {
 }
 @media (max-width: 37.625em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-mobile.png);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-mobile.webp);
   }
   .services-item {
     width: 60%;

@@ -10,7 +10,7 @@
     }
 
     .footer__first-section-paragraph {
-      max-width: 18rem;
+      max-width: 17rem;
     }
   }
 }
@@ -86,9 +86,9 @@
   }
 }
 
-@media (max-width: 56.25em) {
+@media (max-width: 56.35em) {
   .header {
-    background-image: url(../img/hero-small.png);
+    background-image: url(../img/hero-small.webp);
     background-position: top;
   }
 
@@ -181,6 +181,10 @@
     gap: 0rem;
   }
 
+  .about-us__header-textbox-section {
+    gap: 1rem;
+  }
+
   .about-us__header-textbox-section-individual {
     display: flex;
     flex-direction: column;
@@ -211,6 +215,7 @@
 
   .footer__grid {
     grid-template-columns: 1fr 1fr;
+    row-gap: 2rem;
   }
 
   .introduction {
@@ -307,7 +312,7 @@
   }
 }
 
-@media (max-width: 46.875em) {
+@media (max-width: 48.1em) {
   .equipment__textbox__sections-text {
     font-size: 1.2rem;
   }
@@ -322,11 +327,12 @@
   }
 
   .about-us__header-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .about-us__header-textbox {
-    padding-top: 8rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -345,12 +351,13 @@
 
   .about-us__header-textbox-section {
     gap: 2rem;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
   }
 
   .about-us__header-textbox-section-individual-icon {
     margin: 0 auto;
+    font-size: 3rem;
   }
 
   .about-us__header-textbox-section-individual-textbox {
@@ -364,14 +371,33 @@
   .about-us__header-textbox-section-individual-paragraph {
     color: #333;
     max-width: 13rem;
+    font-size: 1.6rem;
   }
 
   .about-us__header::before {
     background-position: top;
+    background-size: cover;
+    background-image:
+      linear-gradient(
+        to right,
+        #f5f5f5 0%,
+        rgba(245, 245, 245, 0.85) 20%,
+        rgba(245, 245, 245, 0.7) 45%,
+        rgba(245, 245, 245, 0.45) 70%,
+        rgba(245, 245, 245, 0) 100%
+      ),
+      url(../img/pocetak.webp);
   }
 
   .about-us-main {
     gap: 1rem;
+  }
+
+  .footer__first-section-photo {
+    img {
+      width: 14rem;
+      height: 8rem;
+    }
   }
 }
 
@@ -384,7 +410,7 @@
         rgba(0, 0, 0, 0.4) 50%,
         rgba(0, 0, 0, 0.1) 100%
       ),
-      url(../img/hero-smallest.png);
+      url(../img/hero-smallest.webp);
     background-position: top;
   }
 
@@ -485,7 +511,7 @@
         rgba(0, 0, 0, 0.4) 50%,
         rgba(0, 0, 0, 0.1) 100%
       ),
-      url(../img/hero-mobile.png);
+      url(../img/hero-mobile.webp);
   }
 
   .services-item {
