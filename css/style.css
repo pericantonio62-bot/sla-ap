@@ -1071,7 +1071,7 @@ span {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.98) 20%, rgba(245, 245, 245, 0.84) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.webp);
+  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.98) 20%, rgba(245, 245, 245, 0.84) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.avif);
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -1487,7 +1487,7 @@ span {
 }
 @media (max-width: 56.35em) {
   .header {
-    background-image: url(../img/hero-small.webp);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-small.webp);
     background-position: top;
   }
   .navbar {
@@ -1809,7 +1809,7 @@ span {
 }
 @media (max-width: 37.625em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-mobile.webp);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-mobile.webp);
   }
   .services-item {
     width: 60%;

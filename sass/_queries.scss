@@ -88,7 +88,14 @@
 
 @media (max-width: 56.35em) {
   .header {
-    background-image: url(../img/hero-small.webp);
+    background-image:
+      linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.6) 0%,
+        rgba(0, 0, 0, 0.4) 50%,
+        rgba(0, 0, 0, 0.1) 100%
+      ),
+      url(../img/hero-small.webp);
     background-position: top;
   }
 
@@ -507,8 +514,8 @@
     background-image:
       linear-gradient(
         to right,
-        rgba(0, 0, 0, 0.6) 0%,
-        rgba(0, 0, 0, 0.4) 50%,
+        rgba(0, 0, 0, 0.4) 0%,
+        rgba(0, 0, 0, 0.2) 50%,
         rgba(0, 0, 0, 0.1) 100%
       ),
       url(../img/hero-mobile.webp);
