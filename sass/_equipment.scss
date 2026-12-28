@@ -3,8 +3,8 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 3rem;
-    padding: 2rem;
-    background-color: #222;
+    padding: 0rem 2rem;
+    background-color: #fff;
     border-radius: 11px;
   }
 
@@ -32,37 +32,58 @@
     }
 
     &-heading {
-      color: #fff;
-      font-size: 3.2rem;
+      color: #222;
+      font-size: 3.6rem;
       font-weight: 500;
-      line-height: 1.1;
-      margin-bottom: 1.6rem;
+      line-height: 1.2;
+      margin-bottom: 1.8rem;
     }
 
     &-paragraph {
-      color: #e0e0e0;
+      color: #444;
       font-size: 1.6rem;
       font-weight: 300;
       line-height: 1.8;
-      margin-bottom: 4rem;
+      margin-bottom: 2rem;
     }
 
     &__sections {
-      display: flex;
-      align-items: center;
-      gap: 3rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+
+      &-individual {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: #fff;
+        border: 2px solid #bbb;
+        border-radius: 11px;
+        padding: 0.6rem 0.6rem;
+      }
 
       &-icon {
-        height: 6rem;
-        width: 6rem;
+        height: 3.6rem;
+        width: 3.6rem;
         color: #e9000c;
         margin-bottom: 0.8rem;
       }
 
       &-text {
-        color: #e4e4e4;
-        font-size: 1.8rem;
+        color: #222;
+        font-weight: 500;
+        font-size: 1.4rem;
         line-height: 1.2;
+        text-align: left;
+        margin-bottom: 0.6rem;
+      }
+
+      &-paragraph {
+        color: #444;
+        font-weight: 400;
+        font-size: 1.2rem;
+        line-height: 1.2;
+        text-align: left;
       }
     }
   }

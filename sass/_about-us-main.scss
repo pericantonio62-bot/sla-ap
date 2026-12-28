@@ -6,6 +6,7 @@
   &-photo {
     width: 100%;
     height: 100%;
+    aspect-ratio: 16 / 9;
     background-size: cover;
     background-repeat: no-repeat;
     border: 4px solid #e8cea4;
@@ -75,4 +76,14 @@
       }
     }
   }
+}
+
+.about-us-main-photo-first {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 4px solid #e8cea4;
+  border-radius: 11px;
 }

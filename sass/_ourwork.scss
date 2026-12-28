@@ -175,3 +175,12 @@
     }
   }
 }
+
+.ourwork__cars-section-first {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 150rem;
+  margin: 0 auto;
+  padding: 0rem 0rem 5rem 0rem;
+}

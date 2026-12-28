@@ -29,7 +29,7 @@ body {
 .header {
   display: flex;
   flex-direction: column;
-  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero.webp);
+  background-image: linear-gradient(to bottom, rgba(10, 12, 16, 0.95) 0%, rgba(10, 12, 16, 0) 25%), linear-gradient(to right, rgba(10, 12, 16, 0.95) 0%, rgba(10, 12, 16, 0.75) 25%, rgba(10, 12, 16, 0.3) 65%, rgba(10, 12, 16, 0.1) 100%), url(../img/hero.webp);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: right top;
@@ -491,12 +491,21 @@ body {
   grid-column: 8/-1;
 }
 
+.ourwork__cars-section-first {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 150rem;
+  margin: 0 auto;
+  padding: 0rem 0rem 5rem 0rem;
+}
+
 .equipment__box {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 3rem;
-  padding: 2rem;
-  background-color: #222;
+  padding: 0rem 2rem;
+  background-color: #fff;
   border-radius: 11px;
 }
 .equipment__textbox-intro {
@@ -520,34 +529,53 @@ body {
   width: 30%;
 }
 .equipment__textbox-heading {
-  color: #fff;
-  font-size: 3.2rem;
+  color: #222;
+  font-size: 3.6rem;
   font-weight: 500;
-  line-height: 1.1;
-  margin-bottom: 1.6rem;
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
 }
 .equipment__textbox-paragraph {
-  color: #e0e0e0;
+  color: #444;
   font-size: 1.6rem;
   font-weight: 300;
   line-height: 1.8;
-  margin-bottom: 4rem;
+  margin-bottom: 2rem;
 }
 .equipment__textbox__sections {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.equipment__textbox__sections-individual {
   display: flex;
-  align-items: center;
-  gap: 3rem;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #fff;
+  border: 2px solid #bbb;
+  border-radius: 11px;
+  padding: 0.6rem 0.6rem;
 }
 .equipment__textbox__sections-icon {
-  height: 6rem;
-  width: 6rem;
+  height: 3.6rem;
+  width: 3.6rem;
   color: #e9000c;
   margin-bottom: 0.8rem;
 }
 .equipment__textbox__sections-text {
-  color: #e4e4e4;
-  font-size: 1.8rem;
+  color: #222;
+  font-weight: 500;
+  font-size: 1.4rem;
   line-height: 1.2;
+  text-align: left;
+  margin-bottom: 0.6rem;
+}
+.equipment__textbox__sections-paragraph {
+  color: #444;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.2;
+  text-align: left;
 }
 .equipment__photobox-photo {
   background-size: cover;
@@ -965,8 +993,14 @@ body {
 
 .grey-background {
   background-color: #f5f6f8;
-  padding-top: 7rem;
+  padding-top: 9rem;
   padding-bottom: 5rem;
+}
+
+.grey-background-last {
+  background-color: #f5f6f8;
+  padding-top: 9rem;
+  padding-bottom: 9rem;
 }
 
 .white-background {
@@ -1167,6 +1201,7 @@ span {
 .about-us-main-photo {
   width: 100%;
   height: 100%;
+  aspect-ratio: 16/9;
   background-size: cover;
   background-repeat: no-repeat;
   border: 4px solid #e8cea4;
@@ -1225,6 +1260,16 @@ span {
 .about-us-main-textbox-section-textbox {
   display: flex;
   flex-direction: column;
+}
+
+.about-us-main-photo-first {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 4px solid #e8cea4;
+  border-radius: 11px;
 }
 
 .gallery-intro {
@@ -1345,7 +1390,7 @@ span {
   color: #111;
   font-size: 4rem;
   font-weight: 600;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
   text-align: center;
 }
 .contact-us-paragraph {
@@ -1353,7 +1398,7 @@ span {
   font-size: 1.4rem;
   font-weight: 400;
   line-height: 1.6;
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.4rem;
   margin-right: auto;
   margin-left: auto;
   max-width: 42rem;
@@ -1487,7 +1532,7 @@ span {
 }
 @media (max-width: 56.35em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-small.webp);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.2) 100%), url(../img/hero-small.webp);
     background-position: top;
   }
   .navbar {
@@ -1545,13 +1590,16 @@ span {
     padding-left: 2.4rem;
     text-align: center;
   }
-  .gallery-section {
-    grid-template-columns: 1fr 1fr;
-  }
   .ourwork__cars-section {
     grid-template-columns: 1fr 1fr;
     column-gap: 1rem;
     row-gap: 2rem;
+  }
+  .ourwork__cars-section-first {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+    row-gap: 2rem;
+    padding: 0 0 2rem 0;
   }
   .ourwork__cars-photo-before {
     width: 100%;
@@ -1560,6 +1608,9 @@ span {
   .ourwork__cars-photo-after {
     width: 100%;
     height: 100%;
+  }
+  .gallery-section {
+    grid-template-columns: 1fr 1fr;
   }
   .about-us__header-grid {
     gap: 0rem;
@@ -1579,10 +1630,10 @@ span {
     max-width: 40rem;
   }
   .ourwork__cars-section {
-    padding: 2rem 0rem 2rem 0rem;
+    padding: 2rem 0rem 0rem 0rem;
   }
   .btn-center {
-    margin: 2rem auto 0 auto;
+    margin: 4rem auto 4rem auto;
   }
 }
 @media (max-width: 50em) {
@@ -1671,8 +1722,40 @@ span {
   }
 }
 @media (max-width: 48.1em) {
+  .equipment__box {
+    grid-template-columns: 1fr;
+    padding: 0rem 4rem;
+  }
+  .equipment__textbox {
+    text-align: center;
+  }
+  .equipment__textbox-intro {
+    padding: 0;
+  }
+  .equipment__textbox-intro::after {
+    left: 7rem;
+  }
+  .equipment__textbox-heading {
+    padding: 0 3rem;
+  }
+  .equipment__textbox-paragraph {
+    padding: 0 2rem 1rem 2rem;
+  }
+  .equipment__textbox__sections {
+    justify-content: center;
+  }
   .equipment__textbox__sections-text {
     font-size: 1.2rem;
+    text-align: center;
+  }
+  .equipment__textbox__sections-paragraph {
+    text-align: center;
+  }
+  .equipment__photobox-photo {
+    height: 35rem;
+  }
+  .equipment__textbox__sections-individual {
+    align-items: center;
   }
   .reviews-boxes-individual-person-paragraph {
     padding-right: 0rem;
@@ -1735,44 +1818,29 @@ span {
 }
 @media (max-width: 43.75em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-smallest.webp);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.2) 100%), url(../img/hero-smallest.webp);
     background-position: top;
   }
   .header__section {
     grid-template-rows: 1fr;
     gap: 2rem;
   }
-  .equipment__box {
-    grid-template-columns: 1fr;
-    padding: 2rem 4rem 2rem 4rem;
-  }
-  .equipment__textbox {
-    text-align: center;
-  }
-  .equipment__textbox-intro::after {
-    left: 7rem;
-  }
-  .equipment__textbox-heading {
-    padding: 0 3rem;
-  }
-  .equipment__textbox-paragraph {
-    padding: 0 2rem 1rem 2rem;
-  }
-  .equipment__textbox__sections {
-    justify-content: center;
-  }
-  .equipment__photobox-photo {
-    height: 35rem;
-  }
   html {
     font-size: 53%;
   }
 }
 @media (max-width: 40.625em) {
+  .equipment__box {
+    padding: 0;
+  }
   .about-us-main {
     grid-template-columns: 1fr;
   }
   .about-us-main-photo {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .about-us-main-photo-first {
     width: 80%;
     margin: 0 auto;
   }
@@ -1787,7 +1855,7 @@ span {
     margin-bottom: 1.4rem;
   }
   .about-us-main-textbox-paragraph {
-    margin: 0 auto;
+    margin: 1rem auto;
   }
   .about-us-main-textbox-section {
     align-items: center;
@@ -1809,7 +1877,7 @@ span {
 }
 @media (max-width: 37.625em) {
   .header {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.1) 100%), url(../img/hero-mobile.webp);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.3) 100%), url(../img/hero-mobile.webp);
   }
   .services-item {
     width: 60%;
