@@ -76,7 +76,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 13vh;
+  height: 11vh;
   position: fixed;
   top: 0;
   left: 0;
@@ -1105,7 +1105,7 @@ span {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.98) 20%, rgba(245, 245, 245, 0.84) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.avif);
+  background: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.9) 20%, rgba(245, 245, 245, 0.7) 45%, rgba(245, 245, 245, 0.4) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.avif);
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -1138,7 +1138,7 @@ span {
   max-width: 45rem;
 }
 .about-us__header-textbox-paragraph {
-  color: #444;
+  color: #333;
   font-size: 1.4rem;
   font-weight: 400;
   line-height: 1.8;
@@ -1804,9 +1804,9 @@ span {
     font-size: 1.6rem;
   }
   .about-us__header::before {
-    background-position: top;
+    background-position: 74%;
     background-size: cover;
-    background-image: linear-gradient(to right, #f5f5f5 0%, rgba(245, 245, 245, 0.85) 20%, rgba(245, 245, 245, 0.7) 45%, rgba(245, 245, 245, 0.45) 70%, rgba(245, 245, 245, 0) 100%), url(../img/pocetak.avif);
+    background-image: linear-gradient(to right, rgba(245, 245, 245, 0.7) 0%, rgba(245, 245, 245, 0.5) 100%), url(../img/pocetak.avif);
   }
   .about-us-main {
     gap: 1rem;
